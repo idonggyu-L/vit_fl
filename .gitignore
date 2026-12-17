@@ -1,0 +1,12 @@
+__pycache__/
+/data/
+/logs/
+/done/
+/save/
+/.locks/
+/wandb/
+/adaptive/
+/LPA/
+/LGA/
+/badnet/
+run_all.out

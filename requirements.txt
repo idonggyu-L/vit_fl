@@ -1,0 +1,16 @@
+# Python 3.10 권장 (3.10에서 설치·실행 확인). 3.9는 hdbscan을 소스에서 빌드하므로 gcc 필요. CUDA 12.1용 PyTorch.
+# RTX 50 시리즈처럼 cu121을 지원하지 않는 GPU면 아래 세 줄 대신 해당 GPU에 맞는 torch/torchvision을 먼저 설치.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.4.1
+torchvision==0.19.1
+
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.3.3
+scikit-learn==1.6.1
+scikit-image==0.24.0
+hdbscan==0.8.42
+matplotlib==3.9.1
+opencv-python-headless==4.10.0.84
+pillow==11.0.0
+# wandb            # 선택: 없어도 실행됨. 기록하려면 설치 후 WANDB_MODE=online
